@@ -2,9 +2,14 @@
 
 An interactive Tencent Maps overlay of the motorcycle-restricted area in central Changsha, China.
 
+## Live site
+
+https://kwuaint.github.io/changsha-motorcycle-ban-map/
+
 ## Files
 
-- `changsha-motorcycle-ban-map.html` — the complete single-file page. Its user interface and labels are in Chinese, as in the original version.
+- `index.html` — a standalone, single-file page ready to run on GitHub Pages or any static host. Chinese UI and labels.
+- `changsha-motorcycle-ban-map.html` — the original archive copy.
 
 ## Boundary data
 
@@ -14,4 +19,4 @@ An interactive Tencent Maps overlay of the motorcycle-restricted area in central
 
 ## Hosting note
 
-The file is kept byte-for-byte identical to the published version. It still contains the WorkBuddy workspace placeholders `__WB_HTTP_PORT__` and `__WB_TMAP_SECRET__`, and a WorkBuddy page injection script. If you serve it outside WorkBuddy, replace those placeholders with your own Tencent Maps service configuration to enable map features.
+`index.html` is self-contained: it has no WorkBuddy placeholders and no workspace injection script. It uses a public Tencent Maps JS API demo key for the basemap. For production or high-traffic use, replace `key=` in the GL JS script URL with your own Tencent Maps browser key and configure its domain whitelist for your host.
